@@ -1,6 +1,6 @@
-If you have a model named something other than user, you can use authenticate with it, and all built-in features and generators will still function normally. Just tell authenticate about your alternate model class when you invoke the install generator. Example:
+If you have a model named something other than user, you can use authenticate with it, and all built-in features and generators will still function normally. Just tell authenticate about your alternate model class when you invoke the install generator.
 
-Create a model named User::Profile and run it's migrations:
+For example, if you want to create a model named User::Profile, you can create the model and run it's migrations:
 
 ```sh
 rails generate model User::Profile
