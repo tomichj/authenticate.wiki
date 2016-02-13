@@ -7,21 +7,24 @@ rails generate model User::Profile
 rake db:migrate
 ```
 
-Run the authenticate install generator, with the model flag, and then run it's migrations:
+Run the authenticate install generator, with the model flag. This will install the authenticate initializer, with `config.user_model` set to your model class, and will generate all database migrations for your model's table. Run the migrations after the install generator runs, like so:
+
 ```sh
 rails generate authenticate:install --model User::Profile
 rake db:migrate
 ```
 
-If you wish to secure all of your application, add `before_action :require_authentication` to your `application_controller.rb` so that it looks like this:
+
+
+As with any other authenticate install, if you wish to secure all of your application, add `before_action :require_authentication` to your `application_controller.rb` so that it looks like this:
 
 ```ruby
 class ApplicationController < ActionController::Base
   include Authenticate::Controller
   before_action :require_authentication
 
-  # Prevent CSRF attacks by raising an exception.
-  # For APIs, you may want to use :null_session instead.
-  protect_from_forgery with: :exception
 end
 ```
+
+Authenticate's built-in routes for signup and user creation will use your User::Profile class.
+
