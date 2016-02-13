@@ -23,8 +23,14 @@ class ApplicationController < ActionController::Base
   include Authenticate::Controller
   before_action :require_authentication
 
+  # ... other content
 end
 ```
 
-Authenticate's built-in routes for signup and user creation will use your User::Profile class.
+Authenticate's built-in routes for signup and user creation will use your User::Profile class. If you wish to dump a copy of authenticate's routes into your `config/routes.rb`, use the routes generator:
 
+```sh
+rails generate authenticate:routes
+```
+
+The routes dumped into your `config/routes.rb` will feature your model class.
