@@ -1,3 +1,7 @@
 Simple Rails authentication.
 
-# Basics
+## Basics
+
+* Basic Installation
+* Installation With A Custom User Model
+
