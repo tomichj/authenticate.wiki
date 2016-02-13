@@ -1,0 +1,3 @@
+Simple Rails authentication.
+
+# Basics
