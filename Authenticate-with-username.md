@@ -7,14 +7,15 @@ Your email address is a unique identifier. Usernames tend to be taken; a user tr
 
 ## How to switch to username
 
-Authenticate ships with username support, but you'll have to take a few manual steps.
+Authenticate ships with username support, but you'll have to take a few manual steps. This guide assumes you've already installed authenticate.
 
 ### Add the username column to user
 
 You'll have to manually add the username column to your user model.
 
 ```sh
-rake generate migration 
+rails generate migration AddUsernameToUsers username:string:uniq
+rake db:migrate
 ```
 
 ### Config
@@ -64,5 +65,5 @@ Edit users/new.html.erb, add the username field above the email field:
 </div>
 ```
 
-You will now be creating users with username, email, and password.
+Now restart your app and test. You shouldbe be creating users with username, email, and password, and authenticating with username and password.
 
