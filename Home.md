@@ -9,5 +9,4 @@ Simple Rails authentication.
 ## Advanced
 
 * [Authenticate with Username](http://github.com/tomichj/authenticate/wikis/Authenticate-with-username)
-
-* [Authenticate with ActionCable](http://github.com/tomichj/authenticate/wikis/Authenticate-with-actioncable)
+* [Authenticate with Action Cable](http://github.com/tomichj/authenticate/wikis/Authenticate-with-actioncable)
