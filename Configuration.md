@@ -5,6 +5,7 @@ Authenticate's configuration is declared in an initializer in your app in `confi
 The generated initializer will be installed with nearly all configuration options commented out. It will look something like this:
 
 ```ruby
+# config/initializers/authenticate.rb
 Authenticate.configure do |config|
   config.rotate_csrf_on_sign_in = true
 
