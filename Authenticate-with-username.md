@@ -1,4 +1,4 @@
-Authenticate can  use :username, rather than :email, to sign up and sign in. However, :username is not desireable for most situations, thus Authenticate defaults to :email.
+Authenticate can  use :username, rather than :email, to sign up and sign in. However, :username is not desirable for most situations, thus Authenticate defaults to :email.
 
 ## Why Not Username?
 
@@ -22,6 +22,7 @@ rake db:migrate
 Set `config.authentication_strategy = :usernmame`, like so:
 
 ```ruby
+# config/initializers/authenticate.rb
 Authenticate.configuration do |config|
   config.authentication_strategy = :usernmame
 end
@@ -66,4 +67,3 @@ Edit users/new.html.erb, add the username field above the email field:
 ```
 
 Now restart your app and test. You shouldbe be creating users with username, email, and password, and authenticating with username and password.
-

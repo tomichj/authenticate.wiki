@@ -1,6 +1,6 @@
 ## How to configure Authenticate
 
-Authenticate's configuration is declared in an initializer in your app in `initializers/authenticate.rb`. This initializer was installed when you used Authenticate's `rails generate authenticate:install` to install Authenticate.
+Authenticate's configuration is declared in an initializer in your app in `config/initializers/authenticate.rb`. This initializer was installed when you used Authenticate's `rails generate authenticate:install` to install Authenticate.
 
 The generated initializer will be installed with nearly all configuration options commented out. It will look something like this:
 

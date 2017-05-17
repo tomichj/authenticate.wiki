@@ -1,4 +1,4 @@
-To add additional attributes to your user model while using Authenticate's user conftoller:
+To add additional attributes to your user model while using Authenticate's user controller:
 
 - extend Authenticate::UsersController
 - override #user_params, permitting the new attributes(s)
@@ -17,8 +17,8 @@ end
 ```
 
 Then update your routes to use your new controller:
+
 ```ruby
 # config/routes.rb
 resources :users, controller: :users, only: :create
 ```
-

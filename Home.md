@@ -7,6 +7,7 @@ Simple Rails authentication.
 * [Authenticate with Additional User Attributes](http://github.com/tomichj/authenticate/wikis/Authenticate-with-additional-user-attributes)
 * [Configuration](http://github.com/tomichj/authenticate/wikis/Configuration)
 * [Case insensitive emails](http://github.com/tomichj/authenticate/wikis/Case-insensitive-emails)
+* [Customize minimum password length](http://github.com/tomichj/authenticate/wikis/Customize-minimum-password-length)
 
 ## Advanced
 
