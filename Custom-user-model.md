@@ -1,4 +1,4 @@
-If you have a model named something other than user, you can use authenticate with it, and all built-in features and generators will still function normally. Just tell authenticate about your alternate model class when you invoke the install generator.
+If you have a model named something other than User, you can use authenticate with it, and all built-in features and generators will still function normally. Just tell authenticate about your alternate model class when you invoke the install generator.
 
 For example, if you want to create a model named User::Profile, you can create the model and run it's migrations:
 
